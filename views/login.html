@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>VoteMe - Login</title>
+</head>
+<body>
+    <main class="container">
+        <section class="page-card">
+            <h1>Einloggen</h1>
+            <form class="form-grid" action="/login" method="POST">
+                <label for="username">Name</label>
+                <input type="text" id="username" name="username" required placeholder="Dein Name">
+
+                <label for="password">Passwort</label>
+                <input type="password" id="password" name="password" required placeholder="Passwort">
+
+                <button type="submit">Einloggen</button>
+            </form>
+            <p>Du hast noch keinen Account? <a href="/register">Registrieren</a></p>
+            <p>Admin? Melde dich hier mit deinen Admin-Zugangsdaten an.</p>
+        </section>
+    </main>
+</body>
+</html>

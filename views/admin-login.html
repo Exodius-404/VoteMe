@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>VoteMe - Admin Login</title>
+</head>
+<body>
+    <main class="container">
+        <section class="page-card">
+            <h1>Admin Login</h1>
+            <form class="form-grid" action="/admin/login" method="POST">
+                <label for="adminName">Admin-Name</label>
+                <input type="text" id="adminName" name="username" required placeholder="Admin">
+
+                <label for="adminPassword">Passwort</label>
+                <input type="password" id="adminPassword" name="password" required placeholder="Admin-Passwort">
+
+                <button type="submit">Zum Dashboard</button>
+            </form>
+            <p><a href="/">Zur Startseite</a></p>
+        </section>
+    </main>
+</body>
+</html>

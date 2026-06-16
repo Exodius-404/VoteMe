@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>VoteMe - Admin Dashboard</title>
+</head>
+<body>
+    <main class="container">
+        <section class="page-card">
+            <div class="header-row">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Verwalte Votes, überprüfe die Teilnehmer und hilf bei Problemen.</p>
+                </div>
+                <div class="button-row">
+                    <button id="fullscreen-button" class="secondary-button">Statistik Vollbild</button>
+                    <button id="admin-logout-button">Abmelden</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-card" id="stats-panel">
+            <h2>Übersicht</h2>
+            <div class="grid-cards"></div>
+        </section>
+        <div id="fullscreen-overlay" class="fullscreen-overlay hidden" aria-hidden="true">
+            <div class="fullscreen-inner">
+                <div class="fullscreen-header">
+                    <div>
+                        <h1>Live Statistik</h1>
+                        <p>Zum Verlassen ist das Admin-Passwort erforderlich.</p>
+                    </div>
+                    <button id="exit-fullscreen-button" class="secondary-button">Verlassen</button>
+                </div>
+                <div id="fullscreen-stats" class="fullscreen-cards"></div>
+                <div id="fullscreen-top3" class="grid-cards"></div>
+            </div>
+            <div id="exit-password-modal" class="password-modal hidden">
+                <div class="password-panel">
+                    <h3>Admin-Passwort eingeben</h3>
+                    <form id="exit-password-form">
+                        <label for="admin-password-exit">Admin Passwort</label>
+                        <input type="password" id="admin-password-exit" required>
+                        <button type="submit">Bestätigen</button>
+                        <button type="button" id="cancel-password-button" class="secondary-button">Abbrechen</button>
+                    </form>
+                    <div id="password-error" class="alert"></div>
+                </div>
+            </div>
+        </div>
+
+        <section class="page-card">
+            <h2>Teilnehmer & Passwörter</h2>
+            <div id="admin-message" class="alert">Lade Daten...</div>
+            <div id="user-table" class="grid-cards"></div>
+        </section>
+
+        <section class="page-card admin-actions">
+            <h2>Admin-Aktionen</h2>
+            <p>Hier kannst du die Runde zurücksetzen oder alle aktuellen Bilder herunterladen.</p>
+            <div class="button-row admin-button-row">
+                <button id="download-images-button" class="secondary-button">Bilder herunterladen</button>
+                <button id="reset-game-button" class="danger-button">Spiel zurücksetzen</button>
+            </div>
+        </section>
+    </main>
+    <script src="/js/admin.js"></script>
+</body>
+</html>

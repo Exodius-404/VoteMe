@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>VoteMe - Registrierung</title>
+</head>
+<body>
+    <main class="container">
+        <section class="page-card">
+            <h1>Registrieren</h1>
+            <form class="form-grid" action="/register" method="POST" enctype="multipart/form-data">
+                <label for="username">Name</label>
+                <input type="text" id="username" name="username" required placeholder="Dein Name">
+
+                <label for="password">Passwort</label>
+                <input type="password" id="password" name="password" required placeholder="Passwort">
+
+                <label for="photo">Foto hochladen</label>
+                <input type="file" id="photo" name="photo" accept="image/*" required>
+
+                <button type="submit">Registrieren</button>
+            </form>
+            <p>Bereits registriert? <a href="/login">Einloggen</a></p>
+        </section>
+    </main>
+</body>
+</html>

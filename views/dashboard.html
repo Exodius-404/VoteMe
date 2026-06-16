@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>VoteMe - Dashboard</title>
+</head>
+<body>
+    <main class="container">
+        <section class="page-card">
+            <div class="header-row">
+                <div>
+                    <h1>Wähle den besten Look</h1>
+                    <p>Du kannst jederzeit wieder einloggen und deine Stimme ändern.</p>
+                    <p><strong>Angemeldet als:</strong> <span id="user-name">...</span></p>
+                    <p><strong>Deine aktuelle Wahl:</strong> <span id="selected-label">...</span></p>
+                </div>
+                <button id="logout-button">Abmelden</button>
+            </div>
+        </section>
+
+        <section class="page-card">
+            <h2>Fotos von Gästen</h2>
+            <div id="message-box" class="alert">Lade Teilnehmer...</div>
+            <div id="vote-grid" class="grid-cards"></div>
+        </section>
+    </main>
+    <script src="/js/user.js"></script>
+</body>
+</html>
